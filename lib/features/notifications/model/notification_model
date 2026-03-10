@@ -1,0 +1,93 @@
+import 'dart:convert';
+
+class NotificationModel {
+  String? notificationId;
+  String? initiator;
+  String? initiatorImage;
+  String? initiatorUsername;
+  bool? read;
+  String? recipient;
+  String? dateSent;
+  String? content;
+  String? status;
+  String? category;
+
+  
+  NotificationModel({
+    this.notificationId,
+    this.initiator,
+    this.initiatorImage,
+    this.initiatorUsername,
+    this.read,
+    this.recipient,
+    this.dateSent,
+    this.content,
+    this.status,
+    this.category,
+  });
+
+
+
+  
+
+  Map<String, dynamic> toMap() {
+    final result = <String, dynamic>{};
+  
+    if(notificationId != null){
+      result.addAll({'notificationId': notificationId});
+    }
+    if(initiator != null){
+      result.addAll({'initiator': initiator});
+    }
+    if(initiatorImage != null){
+      result.addAll({'initiatorImage': initiatorImage});
+    }
+    if(initiatorUsername != null){
+      result.addAll({'initiatorUsername': initiatorUsername});
+    }
+    if(read != null){
+      result.addAll({'read': read});
+    }
+    if(recipient != null){
+      result.addAll({'recipient': recipient});
+    }
+    if(dateSent != null){
+      result.addAll({'dateSent': dateSent});
+    }
+    if(content != null){
+      result.addAll({'content': content});
+    }
+    if(status != null){
+      result.addAll({'status': status});
+    }
+    if(category != null){
+      result.addAll({'category': category});
+    }
+  
+    return result;
+  }
+
+  factory NotificationModel.fromMap(Map<String, dynamic> map) {
+    return NotificationModel(
+      notificationId: map['notificationId'],
+      initiator: map['initiator'],
+      initiatorImage: map['initiatorImage'],
+      initiatorUsername: map['initiatorUsername'],
+      read: map['read'],
+      recipient: map['recipient'],
+      dateSent: map['dateSent'],
+      content: map['content'],
+      status: map['status'],
+      category: map['category'],
+    );
+  }
+
+  String toJson() => json.encode(toMap());
+
+  factory NotificationModel.fromJson(String source) => NotificationModel.fromMap(json.decode(source));
+
+  @override
+  String toString() {
+    return 'NotificationModel(notificationId: $notificationId, initiator: $initiator, initiatorImage: $initiatorImage, initiatorUsername: $initiatorUsername, read: $read, recipient: $recipient, dateSent: $dateSent, content: $content, status: $status, category: $category)';
+  }
+}

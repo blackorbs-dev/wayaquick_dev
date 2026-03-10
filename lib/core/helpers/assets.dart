@@ -1,0 +1,115 @@
+//SVG PATHS
+/// this holds app the string path to any svg  wide
+const String wayaQuickLogo = "assets/images/wayaquicknew.svg";
+const String wayaOnboarding0 = "assets/svg/waya_ob0.svg";
+const String wayaOnboarding1 = "assets/svg/waya_ob1.svg";
+const String wayaOnboarding2 = "assets/svg/waya_ob2.svg";
+const String wayaOnboarding3 = "assets/svg/waya_ob3.svg";
+const String wayaOnboarding4 = "assets/svg/waya_ob4.svg";
+const String wayaOnboarding5 = "assets/svg/waya_ob5.svg";
+const String wayaOnboarding6 = "assets/svg/waya_ob6.svg";
+const String wayaOnboarding7 = "assets/svg/waya_ob7.svg";
+const String tierupgrade = "assets/svg/tierupgrade.svg";
+const String wayaSplashLogo = "assets/svg/splash_logo.svg";
+const String bigNotificationBell = "assets/svg/notif_bigBell.svg";
+const String smallNotificationBell = "assets/svg/notif_smallBell.svg";
+const String verifyOtpImage = "assets/svg/verify_otp_top_image.svg";
+const String inflow = "assets/svg/inflow.svg";
+const String outflow = "assets/svg/outflow.svg";
+const String success = "assets/svgs/success.svg";
+
+
+
+//JPG & PNG PATHS
+/// this holds app the string path to any jpg  app wide
+///
+
+const String accountPlusPng = "assets/images/account-plus.png";
+const String biometrics = "assets/images/biometrics.png";
+const String arrowSvg = "assets/images/arrow_forward.svg";
+const String activateSvg = "assets/images/activate.svg";
+const String backgroundSettingsPng = "assets/images/backgroundsettings.png";
+const String commissionSvg = "assets/images/commission.svg";
+const String currencySvg = "assets/images/currency.svg";
+const String callCustomerSvg = "assets/images/call_customer.svg";
+const String checkSvg = "assets/images/check.svg";
+const String changePassSvg = "assets/images/change_password.svg";
+const String customerSvg = "assets/images/customer.svg";
+const String dateRangeSvg = "assets/images/date_range.svg";
+const String deleteSvg = "assets/images/delete.svg";
+const String biometricsSvg = "assets/images/new_bio.svg";
+const String fingerprintSvg = "assets/images/fingerprint.svg";
+const String failed = "assets/svg/failed.svg";
+const String disputePng = "assets/images/dispute_icon.png";
+const String dispute = "assets/images/dispute.png";
+const String disputeSvg = "assets/images/dispute.svg";
+const String emptyAvatarPng = "assets/images/empty_avatar.png";
+const String exploreSvg = "assets/images/explore.svg";
+const String filterSvg = "assets/images/filter.svg";
+const String grossRevenueSvg = "assets/images/grossrevenue.svg";
+const String helpSvg = "help_n.svg";
+const String help_nSvg = "assets/images/help.svg";
+const String homeSvg = "assets/images/home.svg";
+const String loginSvg = "assets/images/login_n.svg";
+const String logoutSvg = "assets/images/logout_n.svg";
+const String messageSvg = "assets/images/message.svg";
+const String merchantPng = "assets/images/merchant.png";
+const String merchant2Png = "assets/images/merchant2.png";
+const String netRevenueSvg = "assets/images/netrevenue.svg";
+const String nigeriaFlagPng = "assets/images/nigeria_flag.png";
+const String notifPng = "assets/images/notif.png";
+const String notificationSvg = "assets/images/notification.svg";
+const String oneTimeSvg = "assets/images/one_time.svg";
+const String phoneSvg = "assets/images/phone.svg";
+const String searchSvg = "assets/images/search.svg";
+const String payLinkSvg = "assets/images/pay_link.svg";
+const String paymentLinkSvg = "assets/images/payment_link.svg";
+const String paymentLinkPng = "assets/images/paymentlink.svg";
+const String privacySvg = "assets/images/privacy_n.svg";
+const String personImage = "assets/images/person.svg";
+const String questionPng = "assets/images/question_d.png";
+const String questionSvg = "assets/images/question.svg";
+const String recurringSvg = "assets/images/recurring.svg";
+const String referSvg = "assets/images/refer_n.svg";
+const String securitySvg = "assets/images/security_n.svg";
+const String success2 = "assets/images/success.svg";
+const String successSvg = "assets/images/success.svg";
+const String settingsSvg = "assets/images/settings.svg";
+const String settlementsSvg = "assets/images/settlements.svg";
+const String subscriptionsSvg = "assets/images/subscriptions.svg";
+const String termsSvg = "assets/images/terms_n.svg";
+const String twofactorSvg = "assets/images/enable_2factor.svg";
+const String transferSvg = "assets/images/transfer.sgv";
+const String transactionSvg = "assets/images/transaction.svg";
+const String transactionsSvg = "assets/images/transactions.svg";
+const String updateImageSvg = "assets/images/update_image.png";
+const String warningSvg = "assets/images/warning.svg";
+const String wayaGetStartedSvg = "assets/images/waya_getstarted.png";
+const String wayaLockSvg = "assets/images/waya_lock.svg";
+const String wayaLogoPng = "assets/images/waya_logo.png";
+const String wayaOnboard1Png = "assets/images/waya_ob1.png";
+const String wayaOnboard2Png = "assets/images/waya_ob2.png";
+const String wayaOnboard3Png = "assets/images/waya_ob3.png";
+const String wayaOnboard4Png = "assets/images/waya_ob4.png";
+const String wayaOnboard4Svg = "assets/images/waya_ob4.svg";
+const String wayaOnboard5Png = "assets/images/waya_ob5.png";
+const String wayaOnboard5Svg = "assets/images/waya_ob5.svg";
+const String wayaOnboard6Png = "assets/images/waya_ob6.png";
+const String wayaOnboard6Svg = "assets/images/waya_ob6.svg";
+const String wayaOnboard7Png = "assets/images/waya_ob7.png";
+const String wayaOnboard7Svg = "assets/images/waya_ob7.svg";
+const String wayaOnboard8Svg = "assets/images/waya_ob8.svg";
+const String wayaOnboard8Png = "assets.images/waya_ob8.png";
+const String wayaSplashLogoPng = "assets/images/waya_splash_logo.png";
+const String wayaSuccessMarkPng = "assets/images/waya_success_mark.png";
+const String wayaBankSvg = "assets/images/wayabank_n.svg";
+const String wayaBankNavSvg = "assets/images/wayabank_nav.svg";
+const String wayabankPng = "assets/images/wayabank.svg";
+const String wayagramSvg = "assets/images/wayagram.svg";
+const String wayapaySvg = "assets/images/wayapay_n.svg";
+const String wayaposSvg = "assets/images/wayapos.svg";
+const String welcomeMerchantSvg = "assets/images/welcomemerchant.svg";
+const String loud = "assets/images/loud.png";
+const String wayapayPaymentLinkSvg = "assets/svg/wayapay_payment_link.svg";
+const String errorImageJpg = "assets/images/error_image.jpg";
+
